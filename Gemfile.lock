@@ -45,7 +45,7 @@ GEM
       reline
     reline (0.6.3)
       io-console (~> 0.5)
-    rexml (3.4.4)
+    rexml (3.4.6)
     ruby-progressbar (1.13.0)
     simplecov (0.16.1)
       docile (~> 1.1)
@@ -62,9 +62,9 @@ GEM
       readline
       sync
     vcr (6.4.1)
-    webmock (3.42.0)
+    webmock (4.3.0)
       addressable (>= 2.8.0)
-      crack (>= 0.3.2)
+      crack (>= 0.4.6)
       hashdiff (>= 0.4.0, < 2.0.0)
     yard (0.9.45)
 
